@@ -42,12 +42,7 @@ class BookResource extends Resource
                     ->helperText('this field is translatable')
                     ->columnSpanFull(),
 
-                FileUpload::make('cover')
-                    // enable it if you're testing the upload component
-                    //->required()
-                    ->helperText('this field is translatable')
-                    ->disk('public')
-                    ->image(),
+                TextInput::make('cover'),
 
                 // for demo, use CheckboxList with local switcher
                 /*CheckboxList::make('marineVehiclePackage')
@@ -66,7 +61,7 @@ class BookResource extends Resource
                     ->required()
                     ->columnSpanFull(),*/
 
-                Repeater::make('authors')
+                /*Repeater::make('authors')
                     ->helperText('this field is translatable')
                     ->collapsed(false)
                     ->collapsible(false)
@@ -79,7 +74,7 @@ class BookResource extends Resource
                     ->schema([
                         TextInput::make('summary_title'),
                         TextInput::make('summary'),
-                    ]),
+                    ]),*/
 
 
                 /*Group::make()->statePath('json_fields')->schema([

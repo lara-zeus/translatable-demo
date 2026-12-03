@@ -36,6 +36,8 @@ class AdminPanelProvider extends PanelProvider
 
             ->plugins([
                 SpatieTranslatablePlugin::make()
+                    ->validateAllLocales()
+                    ->showIcon()
                     ->defaultLocales(['en', 'es', 'fr']),
             ])
 
